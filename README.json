@@ -220,7 +220,7 @@
                     "open_issues": 1,
                     "owner": "edhlee",
                     "repo": "FLPedBrain",
-                    "stars": 5,
+                    "stars": 4,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T21:26:34.829Z"
@@ -367,7 +367,7 @@
                     "open_issues": 2,
                     "owner": "Substra",
                     "repo": "substra",
-                    "stars": 278,
+                    "stars": 277,
                     "topics": [
                       "federated-learning",
                       "federated-learning-framework"
@@ -2892,7 +2892,7 @@
                             "open_issues": 0,
                             "owner": "maxencenoble",
                             "repo": "Differential-Privacy-for-Heterogeneous-Federated-Learning",
-                            "stars": 78,
+                            "stars": 77,
                             "topics": []
                           },
                           "first_seen": "2026-08-28T21:26:34.829Z"
@@ -3468,7 +3468,7 @@
                             "open_issues": 10,
                             "owner": "TsingZ0",
                             "repo": "PFLlib",
-                            "stars": 2185,
+                            "stars": 2186,
                             "topics": [
                               "attack",
                               "differential-privacy",
@@ -7037,7 +7037,7 @@
                             "open_issues": 56,
                             "owner": "alibaba",
                             "repo": "FederatedScope",
-                            "stars": 1538,
+                            "stars": 1537,
                             "topics": [
                               "federated-learning",
                               "machine-learning",
@@ -10054,7 +10054,7 @@
                             "open_issues": 3,
                             "owner": "AI-secure",
                             "repo": "CRFL",
-                            "stars": 75,
+                            "stars": 76,
                             "topics": [
                               "certified-robustness",
                               "federated-learning",
@@ -10461,7 +10461,7 @@
                             "open_issues": 1,
                             "owner": "XinyiYS",
                             "repo": "Gradient-Driven-Rewards-to-Guarantee-Fairness-in-Collaborative-Machine-Learning",
-                            "stars": 27,
+                            "stars": 28,
                             "topics": [
                               "fairness",
                               "federated-learning",
@@ -10789,7 +10789,7 @@
                             "open_issues": 5,
                             "owner": "AI-secure",
                             "repo": "DBA",
-                            "stars": 204,
+                            "stars": 205,
                             "topics": [
                               "federated-learning"
                             ]
@@ -11646,7 +11646,7 @@
                             "open_issues": 56,
                             "owner": "alibaba",
                             "repo": "FederatedScope",
-                            "stars": 1538,
+                            "stars": 1537,
                             "topics": [
                               "federated-learning",
                               "machine-learning",
@@ -11923,7 +11923,7 @@
                             "open_issues": 56,
                             "owner": "alibaba",
                             "repo": "FederatedScope",
-                            "stars": 1538,
+                            "stars": 1537,
                             "topics": [
                               "federated-learning",
                               "machine-learning",
@@ -12184,7 +12184,7 @@
                             "open_issues": 56,
                             "owner": "alibaba",
                             "repo": "FederatedScope",
-                            "stars": 1538,
+                            "stars": 1537,
                             "topics": [
                               "federated-learning",
                               "machine-learning",
@@ -12209,7 +12209,7 @@
                             "open_issues": 56,
                             "owner": "alibaba",
                             "repo": "FederatedScope",
-                            "stars": 1538,
+                            "stars": 1537,
                             "topics": [
                               "federated-learning",
                               "machine-learning",
@@ -13226,7 +13226,7 @@
                             "open_issues": 0,
                             "owner": "yihangtao",
                             "repo": "MVIG",
-                            "stars": 5,
+                            "stars": 6,
                             "topics": []
                           },
                           "first_seen": "2026-10-17T14:13:09.134Z"
@@ -13955,7 +13955,7 @@
                             "open_issues": 0,
                             "owner": "JiiahaoXU",
                             "repo": "AlignIns",
-                            "stars": 20,
+                            "stars": 21,
                             "topics": []
                           },
                           "first_seen": "2026-08-28T21:26:34.829Z"
@@ -14736,6 +14736,27 @@
                         },
                         {
                           "node_type": "item",
+                          "title": "Data Valuation and Detections in Federated Learning. [PUB",
+                          "description": "] [SUPP] [PDF] [CODE]",
+                          "children": [],
+                          "repo_info": {
+                            "archived": false,
+                            "description": "Implementation of FedBary",
+                            "homepage": null,
+                            "id": 696338678,
+                            "language": "Python",
+                            "license": "MIT",
+                            "last_commit": "2025-03-24T16:59:33Z",
+                            "open_issues": 0,
+                            "owner": "muz1lee",
+                            "repo": "MOTdata",
+                            "stars": 19,
+                            "topics": []
+                          },
+                          "first_seen": "2026-08-28T21:26:34.829Z"
+                        },
+                        {
+                          "node_type": "item",
                           "title": "Improving Plasticity in Online Continual Learning via Collaborative Learning. [PUB",
                           "description": "maorong-wang/CCL-DC",
                           "children": [],
@@ -14751,27 +14772,6 @@
                             "owner": "maorong-wang",
                             "repo": "CCL-DC",
                             "stars": 19,
-                            "topics": []
-                          },
-                          "first_seen": "2026-08-28T21:26:34.829Z"
-                        },
-                        {
-                          "node_type": "item",
-                          "title": "Data Valuation and Detections in Federated Learning. [PUB",
-                          "description": "] [SUPP] [PDF] [CODE]",
-                          "children": [],
-                          "repo_info": {
-                            "archived": false,
-                            "description": "Implementation of FedBary",
-                            "homepage": null,
-                            "id": 696338678,
-                            "language": "Python",
-                            "license": "MIT",
-                            "last_commit": "2025-03-24T16:59:33Z",
-                            "open_issues": 0,
-                            "owner": "muz1lee",
-                            "repo": "MOTdata",
-                            "stars": 18,
                             "topics": []
                           },
                           "first_seen": "2026-08-28T21:26:34.829Z"
@@ -15102,7 +15102,7 @@
                             "id": 388876833,
                             "language": "Python",
                             "license": "Apache-2.0",
-                            "last_commit": "2026-11-28T05:18:01Z",
+                            "last_commit": "2026-11-29T02:38:04Z",
                             "open_issues": 124,
                             "owner": "NVIDIA",
                             "repo": "NVFlare",
@@ -15601,7 +15601,7 @@
                             "id": 388876833,
                             "language": "Python",
                             "license": "Apache-2.0",
-                            "last_commit": "2026-11-28T05:18:01Z",
+                            "last_commit": "2026-11-29T02:38:04Z",
                             "open_issues": 124,
                             "owner": "NVIDIA",
                             "repo": "NVFlare",
@@ -17107,7 +17107,7 @@
                             "open_issues": 56,
                             "owner": "alibaba",
                             "repo": "FederatedScope",
-                            "stars": 1538,
+                            "stars": 1537,
                             "topics": [
                               "federated-learning",
                               "machine-learning",
@@ -17202,7 +17202,7 @@
                             "open_issues": 56,
                             "owner": "alibaba",
                             "repo": "FederatedScope",
-                            "stars": 1538,
+                            "stars": 1537,
                             "topics": [
                               "federated-learning",
                               "machine-learning",
@@ -18317,7 +18317,7 @@
                             "open_issues": 56,
                             "owner": "alibaba",
                             "repo": "FederatedScope",
-                            "stars": 1538,
+                            "stars": 1537,
                             "topics": [
                               "federated-learning",
                               "machine-learning",
@@ -18342,7 +18342,7 @@
                             "open_issues": 56,
                             "owner": "alibaba",
                             "repo": "FederatedScope",
-                            "stars": 1538,
+                            "stars": 1537,
                             "topics": [
                               "federated-learning",
                               "machine-learning",
@@ -18367,7 +18367,7 @@
                             "open_issues": 56,
                             "owner": "alibaba",
                             "repo": "FederatedScope",
-                            "stars": 1538,
+                            "stars": 1537,
                             "topics": [
                               "federated-learning",
                               "machine-learning",
@@ -21378,7 +21378,7 @@
                     "open_issues": 56,
                     "owner": "alibaba",
                     "repo": "FederatedScope",
-                    "stars": 1538,
+                    "stars": 1537,
                     "topics": [
                       "federated-learning",
                       "machine-learning",
@@ -22138,7 +22138,7 @@
                     "open_issues": 20,
                     "owner": "FederatedAI",
                     "repo": "FATE",
-                    "stars": 6111,
+                    "stars": 6110,
                     "topics": [
                       "algorithm",
                       "fate",
@@ -22207,7 +22207,7 @@
                     "open_issues": 20,
                     "owner": "FederatedAI",
                     "repo": "FATE",
-                    "stars": 6111,
+                    "stars": 6110,
                     "topics": [
                       "algorithm",
                       "fate",
@@ -22308,7 +22308,7 @@
                         "open_issues": 7,
                         "owner": "OpenMined",
                         "repo": "PySyft",
-                        "stars": 10064,
+                        "stars": 10063,
                         "topics": [
                           "cryptography",
                           "deep-learning",
@@ -22335,11 +22335,11 @@
                         "id": 241095326,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-28T18:57:13Z",
-                        "open_issues": 411,
+                        "last_commit": "2026-11-29T15:14:09Z",
+                        "open_issues": 413,
                         "owner": "flwrlabs",
                         "repo": "flower",
-                        "stars": 7227,
+                        "stars": 7229,
                         "topics": [
                           "ai",
                           "android",
@@ -22380,7 +22380,7 @@
                         "open_issues": 20,
                         "owner": "FederatedAI",
                         "repo": "FATE",
-                        "stars": 6111,
+                        "stars": 6110,
                         "topics": [
                           "algorithm",
                           "fate",
@@ -22436,7 +22436,7 @@
                         "id": 161556784,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-28T18:14:57Z",
+                        "last_commit": "2026-11-28T19:56:38Z",
                         "open_issues": 294,
                         "owner": "google-parfait",
                         "repo": "tensorflow-federated",
@@ -22461,7 +22461,7 @@
                         "open_issues": 92,
                         "owner": "secretflow",
                         "repo": "secretflow",
-                        "stars": 2720,
+                        "stars": 2719,
                         "topics": [
                           "confidential-computing",
                           "data-analysis",
@@ -22494,7 +22494,7 @@
                         "open_issues": 10,
                         "owner": "TsingZ0",
                         "repo": "PFLlib",
-                        "stars": 2185,
+                        "stars": 2186,
                         "topics": [
                           "attack",
                           "differential-privacy",
@@ -22531,7 +22531,7 @@
                         "open_issues": 56,
                         "owner": "alibaba",
                         "repo": "FederatedScope",
-                        "stars": 1538,
+                        "stars": 1537,
                         "topics": [
                           "federated-learning",
                           "machine-learning",
@@ -22585,7 +22585,7 @@
                         "id": 388876833,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-28T05:18:01Z",
+                        "last_commit": "2026-11-29T02:38:04Z",
                         "open_issues": 124,
                         "owner": "NVIDIA",
                         "repo": "NVFlare",
@@ -22998,7 +22998,7 @@
                         "open_issues": 6,
                         "owner": "microsoft",
                         "repo": "PersonalizedFL",
-                        "stars": 413,
+                        "stars": 412,
                         "topics": [
                           "deep-learning",
                           "federated-learning",
@@ -23216,7 +23216,7 @@
                         "open_issues": 2,
                         "owner": "Substra",
                         "repo": "substra",
-                        "stars": 278,
+                        "stars": 277,
                         "topics": [
                           "federated-learning",
                           "federated-learning-framework"
@@ -24148,7 +24148,7 @@
                         "open_issues": 0,
                         "owner": "Fractal-Compute-Orchestrations",
                         "repo": "FractalWorkspace",
-                        "stars": 9168,
+                        "stars": 9169,
                         "topics": [
                           "compute-orchestration",
                           "distributed-systems",
@@ -24180,7 +24180,7 @@
                         "open_issues": 0,
                         "owner": "Fractal-Compute-Orchestrations",
                         "repo": "FractalCore",
-                        "stars": 4945,
+                        "stars": 4946,
                         "topics": [
                           "backend",
                           "fedavg",
@@ -24213,7 +24213,7 @@
                         "open_issues": 0,
                         "owner": "Fractal-Compute-Orchestrations",
                         "repo": "FractalCore",
-                        "stars": 4945,
+                        "stars": 4946,
                         "topics": [
                           "backend",
                           "fedavg",
@@ -24269,7 +24269,7 @@
                 "open_issues": 9,
                 "owner": "innovation-cat",
                 "repo": "Awesome-Federated-Machine-Learning",
-                "stars": 2102,
+                "stars": 2101,
                 "topics": [
                   "computer-vision",
                   "deep-learning",
@@ -24364,7 +24364,7 @@
                     "open_issues": 9,
                     "owner": "innovation-cat",
                     "repo": "Awesome-Federated-Machine-Learning",
-                    "stars": 2102,
+                    "stars": 2101,
                     "topics": [
                       "computer-vision",
                       "deep-learning",
@@ -24620,7 +24620,7 @@
                     "open_issues": 5,
                     "owner": "AI-secure",
                     "repo": "FLBenchmark-toolkit",
-                    "stars": 48,
+                    "stars": 49,
                     "topics": [
                       "benchmark",
                       "federated-learning",
@@ -24652,7 +24652,7 @@
                     "open_issues": 14,
                     "owner": "yzhao062",
                     "repo": "anomaly-detection-resources",
-                    "stars": 9463,
+                    "stars": 9462,
                     "topics": [
                       "anomaly-detection",
                       "awesome",
@@ -24719,7 +24719,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T18:57:55.505Z",
+    "last_updated": "2026-11-29T19:14:31.173Z",
     "original_repository_info": {
       "archived": false,
       "description": "Comprehensive and timely academic information on federated learning (papers, frameworks, datasets, tutorials, workshops)",
